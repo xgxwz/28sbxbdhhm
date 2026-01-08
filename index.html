@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html xml:lang="zh-Hans" lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no">
+    <title>上标/下标电话号码生成器 - 一键生成上标形式的电话号码 - 轩哥软件</title>
+    <meta name="color-scheme" content="light">
+    <meta name="Keywords" content="上标电话号码,下标电话号码,昵称电话号码,昵称中电话号码生成,生成带有电话号码的昵称,带有手机号码的昵称生成">
+    <meta name="description" content="上标电话，就是其位置在正常文字顶部位置的电话号码，看上去在正常文字的右上方，因此称为上标电话。下标电话号码，就是在正常文字的底部位置显示电话号，看上去就是正常文字的右下方。这种显示方式，一般用于微信昵称，微博昵称等。">
+    <meta name="renderer" content="webkit">
+        <meta property="og:title" content="上标/下标电话号码生成器 - 一键生成上标形式的电话号码 - 轩哥软件">
+    <meta property="og:description" content="上标电话，就是其位置在正常文字顶部位置的电话号码，看上去在正常文字的右上方，因此称为上标电话。下标电话号码，就是在正常文字的底部位置显示电话号，看上去就是正常文字的右下方。这种显示方式，一般用于微信昵称，微博昵称等。">
+<meta property="og:type" content="article">
+     <script src="jquery-2.2.4.min.js"></script>
+    <link rel="stylesheet" href="layui.css">
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="aitoollist.css">
+        <script src="layui.js"></script>
+</head>
+<body class="clear">    </div>
+    <div class="tools-cent 80f2f9eead">
+        <div class="layui-form layui-form-pane in layfmb5 zhaidivs aef70fc431">
+    <div class="layui-form-item 2d4f2cca6f">
+        <label class="layui-form-label">电话号码</label>
+        <div class="layui-input-block a2be754ec8">
+            <input type="text" name="telpone" placeholder="仅支持0-9、+、-、()符号" value="1380000000" class="layui-input">
+        </div>
+    </div>
+    <div class="layui-form-item 2d4f2cca6f" pane>
+        <label class="layui-form-label">号码位置</label>
+        <div class="layui-input-block a2be754ec8">
+            <input type="radio" name="date_type" value="1" title="上标" checked lay-filter="date_type">
+            <input type="radio" name="date_type" value="0" title="下标" lay-filter="date_type">
+        </div>
+    </div>
+    <div class="layui-form-item 2d4f2cca6f">
+        <label class="layui-form-label">昵称文字</label>
+        <div class="layui-input-block a2be754ec8">
+            <input type="text" name="alias" placeholder="输入昵称文字" value="轩哥哥" class="layui-input">
+        </div>
+    </div>
+    <div class="layui-form-item 2d4f2cca6f" pane>
+        <label class="layui-form-label">添加TEL</label>
+        <div class="layui-input-block a2be754ec8">
+            <input type="radio" name="date_tel" value="1" title="添加" checked lay-filter="date_tel">
+            <input type="radio" name="date_tel" value="0" title="取消" lay-filter="date_tel">
+        </div>
+    </div>
+    <div class="layui-form-item marbs0 96e386a739">
+        <span onclick="calc()" class="layui-btn layui-btn-fluid layui-btn-normal d57a040853">开启转换</span>
+    </div>
+</div>
+<div class="zhaidivsres e64db90807"><textarea></textarea></div>
+<script>document.write(function(a){a=unescape(a);var c=String.fromCharCode(a.charCodeAt(0)-a.length);for(var i=1;i<a.length;i++){c+=String.fromCharCode(a.charCodeAt(i)-c.charCodeAt(i-1))}return c}("%u01A4%A0%CD%DF%96%83%CF%CD%D4%E6%B0_%94%D7%D8%E7%E8%DD%D9%E3%93%82%97%99%C9%99%98%94%95%C8%9BZ%60H*@@@%5C%AF%E3%D1%CF%8E%83%CF%CD%D4%E6%B0_%95%E3%D1%CF%CD%98jgml%99%C5%91f%98%84%60%u51B1%uA001%uB5BA%uC511%uAF5C%uA042%uCD98%u7DE7%uFF56k%A2%E3%D1%CF%ACH*@@@%5C%AC%AEo%u3032%u7E0B%uB611%uDD3C%u0112%uDFD4%uCBF8%u771B%u5642%uC28B%uC99B%uD4BC%uDC0B%uC0DE%uAF4A%uA1FD%uD7DC%uF010%uDF78%uC73A%u9C32%uC367%u0112%uDFD4%uCBF8%uA803%u303Ek%9F%AEH*@@@%5C%AC%AEp%u3033%u7E0C%uB612%uDD3C%u0112%uDFD4%uCBF8%u771B%u5642%uC28B%uC99B%uD4BC%uDC0B%uC0DE%uAF4A%uA1FE%uD7DD%uF010%uDF78%uC73A%u9C32%uC367%u0112%uDFD4%uCBF8%uA803%u303Ek%9F%AEH*@@@%5C%AC%AEq%u3034%u972D%uC511%uAF5C%uA566%uA2D4%uC404%uD72F%uC036%uC52F%uB513%uB611%uCA1D%uB021%uB612%uDD3C%u0112%uDFD4%uCBF8%uEE85%uDC0B%uC0DE%uACDC%uAD3E%u5AC5%u6A70%uBCE9%uAD3E%uAFA8%uA27D%uC3B6%uD4D6%uAF8F%uB616%uE025%u78FC%u5EBA%uB308%uB98F%uE025%uF539%uAB4B%u3022%5Ck%9F%AEH*@@@%5C%AC%AEp%u3033%u972D%uC511%uAF5C%uA03C%uB3F4%uC830%u6331%5Df%u303A%u302C%u302C%u302E%u302E%u3029Q%u4E33%uB611%uBC93%uA297%uB612%uDE8B%uF1AA%uCF1D%u5303%u9570%u263D%uDE74%uC9C1%uCF1D%uA56D%uACF9%uC10A%uC0DE%uAA71%uB223%uCE6C%uC99B%uD4BC%uDC0B%uC0DE%uC195%uDF78%uA93C%u303Ek%9F%AEH*@@@%5C%AC%AEq%u3034%u90A9%uB7D0%uE2E6%u0B2C%uCD78%uB611%uCA1D%uB021%uB612%uDE8B%uEBB9%u0112%uDFD4%uB9ED%u6502%u52FB%uA2D4%uDEEE%uF2F2%uC918%uBA55%uBA64%uDF78%u795C%u2143%u2143%u7B48%uCF1D%u83F9%u303Ek%9F%AEH*@@@%5C%AC%AEs%u3036%u972D%uC511%uAF5C%uD026%uDB0D%uB68F%uA881%u4D5C%u6328%uE13E%uCE8E%uA083%uA30E%u5311%u7007%uD0DE%uBF11%uB068%uC667%uA521%u303Ek%9F%AEHFk%93%CD%DF%B4H"));</script><script>
+var _0x399ba8=_0x1639;function _0x3f0c(){var _0x567f7d=['input[name=\x22date_type\x22]:checked','746680TzhSYO','317560tlVXnT','2775249VWLpyn','join','input[name=\x22telpone\x22]','.zhaidivsres','msg','70DKMpmW','1370595QlSPKK','use','radio(date_type)','12Rlnste','.zhaidivsres\x20textarea','31882960rXcWay','split','val','昵称不能为空','手机号码不能为空','1063074FYAZeZ','form','9guQwoO','calc','map','15264kQvlnQ','css'];_0x3f0c=function(){return _0x567f7d;};return _0x3f0c();}function _0x1639(_0x443875,_0xb7d680){var _0x3f0c60=_0x3f0c();return _0x1639=function(_0x1639fa,_0x2bc18b){_0x1639fa=_0x1639fa-0xb1;var _0x497884=_0x3f0c60[_0x1639fa];return _0x497884;},_0x1639(_0x443875,_0xb7d680);}(function(_0x42fcd2,_0x7c4e0a){var _0x51c481=_0x1639,_0x40e6ba=_0x42fcd2();while(!![]){try{var _0x2ba7e1=-parseInt(_0x51c481(0xc8))/0x1+-parseInt(_0x51c481(0xc5))/0x2+-parseInt(_0x51c481(0xca))/0x3+-parseInt(_0x51c481(0xb9))/0x4*(parseInt(_0x51c481(0xb6))/0x5)+parseInt(_0x51c481(0xc0))/0x6+parseInt(_0x51c481(0xb5))/0x7*(-parseInt(_0x51c481(0xc9))/0x8)+parseInt(_0x51c481(0xc2))/0x9*(parseInt(_0x51c481(0xbb))/0xa);if(_0x2ba7e1===_0x7c4e0a)break;else _0x40e6ba['push'](_0x40e6ba['shift']());}catch(_0x50acb3){_0x40e6ba['push'](_0x40e6ba['shift']());}}}(_0x3f0c,0x71f55),layui[_0x399ba8(0xb7)]([_0x399ba8(0xc1)],function(){var _0x166320=_0x399ba8,_0x31c22d=layui[_0x166320(0xc1)];window[_0x166320(0xc3)]=function(){var _0x5b111d=_0x166320,_0x461089='℡',_0x3165b3={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','(':'⁽',')':'⁾','+':'⁺','-':'⁻'},_0x5e4e04={'0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉','(':'₍',')':'₎','+':'₊','-':'₋'},_0x210cd9='',_0x57e1a8=$(_0x5b111d(0xb2))[_0x5b111d(0xbd)]();if(_0x57e1a8['length']<0x1)return layer[_0x5b111d(0xb4)](_0x5b111d(0xbf)),![];;var _0x44397c=$('input[name=\x22alias\x22]')[_0x5b111d(0xbd)]();if(_0x44397c['length']<0x1)return layer['msg'](_0x5b111d(0xbe)),![];;var _0x5ea97d=_0x57e1a8[_0x5b111d(0xbc)]('');$(_0x5b111d(0xc7))[_0x5b111d(0xbd)]()==0x1?_0x5ea97d=_0x5ea97d[_0x5b111d(0xc4)](function(_0x53dfc1){return _0x3165b3[_0x53dfc1]===undefined?_0x53dfc1:_0x3165b3[_0x53dfc1];}):_0x5ea97d=_0x5ea97d[_0x5b111d(0xc4)](function(_0x1ea8c0){return _0x5e4e04[_0x1ea8c0]===undefined?_0x1ea8c0:_0x5e4e04[_0x1ea8c0];}),_0x5ea97d=_0x5ea97d[_0x5b111d(0xb1)](''),_0x210cd9=_0x5ea97d,$('input[name=\x22date_tel\x22]:checked')[_0x5b111d(0xbd)]()==0x1&&(_0x210cd9=_0x461089+_0x5ea97d),_0x210cd9=_0x44397c+_0x210cd9,$(_0x5b111d(0xb3))[_0x5b111d(0xc6)]('display','block'),$(_0x5b111d(0xba))[_0x5b111d(0xbd)](_0x210cd9);},_0x31c22d['on']('radio(date_tel)',function(_0x46a4d2){window['calc']();}),_0x31c22d['on'](_0x166320(0xb8),function(_0x5ad17f){var _0x4d9701=_0x166320;window[_0x4d9701(0xc3)]();});}));
+</script>    </div>
+</div>
+</body>
+</html>
